@@ -1,1 +1,1 @@
-Welcome to the evds-data-analytics wiki!
+Welcome to the EVDS Data Analytics Wiki.
