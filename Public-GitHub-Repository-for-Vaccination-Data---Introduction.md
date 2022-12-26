@@ -6,6 +6,6 @@
 * For vaccination data, the NDoH makes use of vaccination data captured on the EVDS
 * GitHub Repository can be accessed here: 
 * https://github.com/ndoh-evds/evds-data-analytics 
-* Data available is read-only and updated on a daily basis by the NDoH
+* Data available is read-only and PLEASE NOTE THAT CHANGES TO THE DATA IN GITHUB WILL REFLECT ON JANUARY 2023 (Please refer to home page of the wiki for details)
 * NDoH has placed the necessary security measures in place to ensure the data cannot be edited or tampered with
 
